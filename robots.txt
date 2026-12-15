@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cheritew-wq.github.io/mow-concept/sitemap.xml
