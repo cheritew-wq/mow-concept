@@ -1,5 +1,5 @@
 // Configuration: ajouter le lien Calendly ici quand il est prêt
-const CALENDLY_URL = ""; // ex: "https://calendly.com/votre-compte/intervention"
+const CALENDLY_URL = "https://calendly.com/mowconcept-info/30min";
 const CONTACT_EMAIL = "info@mowconcept.ch";
 
 // Menu mobile
