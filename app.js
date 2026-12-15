@@ -50,3 +50,9 @@ if(f){f.addEventListener("submit",e=>{
   location.href=`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
   document.getElementById("ok").style.display="block";
 })}
+
+// Visionneuse photos
+const lb=document.createElement("div");lb.id="lb";lb.innerHTML="<img alt=''>";document.body.appendChild(lb);
+document.querySelectorAll("[data-lb]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();lb.querySelector("img").src=a.href;lb.querySelector("img").alt=a.querySelector("img").alt;lb.style.display="grid"}));
+lb.addEventListener("click",()=>lb.style.display="none");
+document.addEventListener("keydown",e=>{if(e.key==="Escape")lb.style.display="none"});
